@@ -4,6 +4,9 @@
  */
 public class HelloApp{
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        
+        String[] name = {"Roy","Sai"};
+        
+        System.out.println("Name is 1st student : "+name[0]+ " Name of 2nd Student : "+name[1]);
     }
 }
