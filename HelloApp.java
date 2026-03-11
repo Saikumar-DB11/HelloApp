@@ -12,9 +12,6 @@ public class HelloApp {
             }
         }
         String name = nameBuilder.toString();
-        else{
-            name = "World";
-        }
         System.out.println("Hello, " + name + "!");
     }
 }
